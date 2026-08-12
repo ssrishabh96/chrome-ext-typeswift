@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "TypeSwift — Text Expansion & Snippet Manager",
+  "version": "1.0.0",
+  "description": "Type shortcuts that auto-expand to full text snippets. Variables, categories, rich text, import/export. Works everywhere — forms, emails, docs. 100% local, zero cloud.",
+  "permissions": ["sidePanel", "storage", "contextMenus", "clipboardRead", "activeTab"],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Open TypeSwift"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E",
+        "mac": "Command+Shift+E"
+      },
+      "description": "Open TypeSwift side panel"
+    },
+    "quick-search": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Space",
+        "mac": "Command+Shift+Space"
+      },
+      "description": "Quick snippet search overlay"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["engagement-tracker.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

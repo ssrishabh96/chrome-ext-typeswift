@@ -1,0 +1,57 @@
+TypeSwift is a powerful text expansion and snippet manager that lets you type less and do more. Create custom shortcuts that instantly expand into full text blocks anywhere on the web.
+
+🚀 INSTANT TEXT EXPANSION
+• Define trigger shortcuts (/sig, /thanks, /hello) that expand into full text
+• Works in Gmail, Slack, Google Docs, forms, social media, code editors — everywhere
+• Expand with Space, Tab, or Enter (your choice)
+
+📝 17+ DYNAMIC VARIABLES
+• {{date}}, {{time}}, {{timestamp}} — Date and time in any format
+• {{clipboard}} — Insert clipboard contents automatically
+• {{cursor}} — Control cursor position after expansion
+• {{domain}}, {{url}}, {{title}} — Current page info
+• {{tomorrow}}, {{nextweek}} — Future dates
+• {{random}}, {{uuid}} — Random data generation
+
+📂 ORGANIZE & SEARCH
+• Categories with custom icons and colors
+• Tags for cross-category organization
+• Full-text search across triggers, titles, content, and tags
+• Per-snippet usage statistics
+
+⚡ QUICK SEARCH OVERLAY
+• Ctrl+Shift+Space (⌘+Shift+Space on Mac) opens instant search
+• Find and insert any snippet without remembering the trigger
+• Keyboard navigation: ↑↓ to browse, Enter to insert, ESC to close
+
+📊 USAGE STATISTICS
+• Track total expansions and characters saved
+• See how much time you've saved
+• 14-day activity chart
+• Expansion history with timestamps
+
+🔄 IMPORT/EXPORT
+• Export all snippets as JSON
+• Import snippets from files
+• Share snippet packs with your team
+
+🔒 100% PRIVATE — ZERO CLOUD
+• All data stored locally in your browser
+• No accounts, no servers, no tracking
+• No data ever leaves your device
+• Clipboard is only read when {{clipboard}} variable is used
+
+🎨 BEAUTIFUL DESIGN
+• Clean, modern side panel UI (not a tiny popup)
+• Full dark mode support (follows your system)
+• Accessible: keyboard navigation, screen reader support
+• Smooth animations with reduced motion support
+
+KEYBOARD SHORTCUTS
+• Ctrl+Shift+E (⌘+Shift+E): Open TypeSwift
+• Ctrl+Shift+Space (⌘+Shift+Space): Quick snippet search
+
+STARTER SNIPPETS INCLUDED
+Comes with 5 ready-to-use snippets for greetings, email signatures, thank-you replies, console logging, and code reviews.
+
+Free and open source. No ads. No premium. Just type.

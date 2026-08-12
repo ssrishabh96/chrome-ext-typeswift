@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to TypeSwift</title>
+  <link rel="stylesheet" href="onboarding.css" />
+</head>
+<body>
+  <div class="ob-container">
+    <!-- Hero Section -->
+    <header class="ob-hero">
+      <div class="ob-logo">⚡</div>
+      <h1 class="ob-title">TypeSwift</h1>
+      <p class="ob-subtitle">Text Expansion & Snippet Manager</p>
+    </header>
+
+    <!-- Steps -->
+    <div class="ob-steps" role="list">
+      <!-- Step 1 -->
+      <div class="ob-step" role="listitem">
+        <div class="ob-step-number">1</div>
+        <div class="ob-step-content">
+          <h2>Create Snippets with Triggers</h2>
+          <p>Define shortcuts like <code>/sig</code>, <code>/thanks</code>, or <code>/hello</code> that expand into full text blocks when you type them.</p>
+          <div class="ob-demo">
+            <div class="ob-demo-row">
+              <span class="ob-demo-trigger">/sig</span>
+              <span class="ob-demo-arrow">→</span>
+              <span class="ob-demo-result">Best regards,<br>John Doe<br>Sent on August 10, 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="ob-step" role="listitem">
+        <div class="ob-step-number">2</div>
+        <div class="ob-step-content">
+          <h2>Use Dynamic Variables</h2>
+          <p>Your snippets can include dynamic data that fills in automatically when expanded:</p>
+          <div class="ob-vars-grid">
+            <div class="ob-var"><code>{{date}}</code> Current date</div>
+            <div class="ob-var"><code>{{time}}</code> Current time</div>
+            <div class="ob-var"><code>{{clipboard}}</code> Clipboard contents</div>
+            <div class="ob-var"><code>{{cursor}}</code> Cursor position</div>
+            <div class="ob-var"><code>{{dayofweek}}</code> Day of the week</div>
+            <div class="ob-var"><code>{{tomorrow}}</code> Tomorrow's date</div>
+            <div class="ob-var"><code>{{domain}}</code> Current website</div>
+            <div class="ob-var"><code>{{uuid}}</code> Random UUID</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="ob-step" role="listitem">
+        <div class="ob-step-number">3</div>
+        <div class="ob-step-content">
+          <h2>Works Everywhere</h2>
+          <p>TypeSwift works in any text field — Gmail, Slack, Google Docs, forms, social media, code editors, and more. Just type your trigger and press <kbd>Space</kbd> or <kbd>Tab</kbd> to expand.</p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="ob-step" role="listitem">
+        <div class="ob-step-number">4</div>
+        <div class="ob-step-content">
+          <h2>Quick Search with <kbd>Ctrl+Shift+Space</kbd></h2>
+          <p>Forgot your trigger? Press <kbd>Ctrl+Shift+Space</kbd> (or <kbd>⌘+Shift+Space</kbd> on Mac) to open the quick search overlay. Search and insert any snippet instantly.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Permissions -->
+    <div class="ob-permissions">
+      <h3>Permissions We Request</h3>
+      <div class="ob-perm-list">
+        <div class="ob-perm">
+          <span class="ob-perm-icon">📝</span>
+          <div>
+            <strong>Access to text fields</strong>
+            <p>To detect your trigger shortcuts and expand them in-place.</p>
+          </div>
+        </div>
+        <div class="ob-perm">
+          <span class="ob-perm-icon">📋</span>
+          <div>
+            <strong>Clipboard read</strong>
+            <p>Only when your snippet uses the <code>{{clipboard}}</code> variable. Never read otherwise.</p>
+          </div>
+        </div>
+        <div class="ob-perm">
+          <span class="ob-perm-icon">💾</span>
+          <div>
+            <strong>Local storage</strong>
+            <p>To save your snippets, settings, and usage stats. All data stays on your device.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Privacy -->
+    <div class="ob-privacy">
+      <h3>🔒 100% Private</h3>
+      <p>TypeSwift runs entirely on your device. No data is sent to any server. Your snippets, statistics, and usage patterns never leave your browser. <a href="PRIVACY.md" target="_blank">Read our privacy policy</a>.</p>
+    </div>
+
+    <!-- CTA -->
+    <div class="ob-cta">
+      <button class="ob-btn-primary" id="btn-get-started">
+        ⚡ Get Started — Open TypeSwift
+      </button>
+      <p class="ob-hint">Click the ⚡ icon in your toolbar or press <kbd>Ctrl+Shift+E</kbd></p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="ob-footer">
+      <p>TypeSwift v1.0.0 · Made with ❤️ · <a href="PRIVACY.md" target="_blank">Privacy</a></p>
+    </footer>
+  </div>
+
+  <script src="onboarding.js"></script>
+</body>
+</html>
